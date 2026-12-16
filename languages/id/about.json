@@ -1,0 +1,15 @@
+{
+  "title": "Bahasa Indonesia",
+  "author": "CMDR ZidentZ",
+  "version": "1.1",
+  "description": "100% translated to Bahasa, still require double checking if found any grammar errors and typos.",
+  "tags": [
+    "indonesian",
+    "bahasa-indonesia",
+    "id"
+  ],
+  "changes": [
+    "First translation to Bahasa Indonesia",
+    "Discord translation reverted to English"
+  ]
+}
